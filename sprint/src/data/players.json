@@ -1,0 +1,48 @@
+{
+  "players": [
+    {
+      "id": "1",
+      "name": "Camila Duarte",
+      "position": "Atacante",
+      "age": 19,
+      "highlights": "Atacante veloz, conhecida por sua finalização certeira e por decidir jogos importantes.",
+      "photo": "/src/assets/imagem1.jpeg",
+      "club": "Corinthians",
+      "state": "SP",
+      "country": "Brasil"
+    },
+    {
+      "id": "2",
+      "name": "Beatriz Silva",
+      "position": "Meio-campo",
+      "age": 23,
+      "highlights": "Meio-campista com excelente visão de jogo e passes precisos.",
+      "photo": "/src/assets/imagem2.jpeg",
+      "club": "Santos",
+      "state": "SP",
+      "country": "Brasil"
+    },
+    {
+      "id": "3",
+      "name": "Fernanda Santos",
+      "position": "Zagueira",
+      "age": 25,
+      "highlights": "Zagueira forte no jogo aéreo e com grande capacidade de liderança.",
+      "photo": "/src/assets/imagem3.jpeg",
+      "club": "Flamengo",
+      "state": "RJ",
+      "country": "Brasil"
+    },
+    {
+      "id": "4",
+      "name": "Mariana Costa",
+      "position": "Goleira",
+      "age": 21,
+      "highlights": "Goleira ágil com excelentes reflexos e boa saída de bola.",
+      "photo": "/src/assets/imagem4.jpeg",
+      "club": "Palmeiras",
+      "state": "SP",
+      "country": "Brasil"
+    }
+  ]
+}
